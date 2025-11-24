@@ -109,7 +109,7 @@ python finetuning.py \
   --attn_implementation flash_attention_2 \
   --quantization_load load_in_4bit \
   --plot_loss
-  --patience 2 &
+  --patience 2 
 ```
 
 ```bash
@@ -151,7 +151,3 @@ tensorboard --logdir "<你的 train_dir>/logs"
 	- `fintuning.py`：加载所有训练状态（优化器、LR 等），从上次 step 继续训练
 	- `fintuning-checkpoint.py`：仅加载模型参数，优化器等初始化，从 step 1 开始训练，但权重参数已是 checkpoint 的了
 - 二者训练效果差异不大
-
----
-## TODO
-- [ ] 增加测试文件，用于评估微调模型性能
